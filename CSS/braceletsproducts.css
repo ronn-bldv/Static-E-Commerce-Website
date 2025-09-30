@@ -1,0 +1,346 @@
+body{
+  margin: 10px;
+  font-family:Tahoma;
+}
+
+.header{
+    background-color: #ffffff;
+    overflow: hidden;
+  }
+  
+  img{
+    width: 40px;
+    border-radius: 20px;
+  }
+  
+  .header a{
+    color: #000000;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 15px;
+    margin-top: -15px;
+    position: relative; top: -40px;
+  }
+  
+  .header a:hover {
+    background-color: #dfeded;
+    color: black;
+  }
+  
+  .icons{
+    padding: 14px 16px;
+    position: relative; top: -35px;
+  }
+  .contact{
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: -150px;
+  }
+  
+  .contact .content{
+    max-width: 800px;
+    text-align: center;
+  }
+  
+  .contact .content h2{
+    font-size: 50px;
+    font-weight: 600;  
+  }
+  
+  .contact .content p{
+    font-weight: 500;  
+  }
+  
+  .contact-info{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+  }
+  
+  .contact .contact-info-details{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+  
+  }
+  
+  .contact .contact-info-details .contact-info-box{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+  }
+  
+  .contact .contact-info-details .contact-info-box .contact-info-icon{
+    min-width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+  }
+  
+  .contact .contact-info .contact-info-box .contact-info-text{
+    display: flex;
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 300;
+    flex-direction: column;
+  }
+  
+  
+  .contact .contact-info .contact-info-box .contact-info-text h3{
+    font-weight: 600;
+  }
+  
+  .contactForm{
+    width: 40%;
+    padding: 40px;
+    background-color: #FDFF9A;
+  }
+  
+  .contactForm h2{
+    font-size: 30px;
+    color: black;
+    font-weight: 600;
+    
+  }
+  
+  .contactForm .inputBox{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+  .contactForm .inputBox input{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    background-color: #FDFF9A;
+  }
+  
+  .contactForm .inputBox textarea{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    background-color: #FDFF9A;
+    resize: none;
+  }
+  
+  .contactForm .inputBox span{
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: black;
+  }
+  
+  .contactForm .inputBox input:focus ~ span,
+  .contactForm .inputBox input:valid ~ span,
+  .contactForm .inputBox textarea:focus ~ span,
+  .contactForm .inputBox textarea:valid ~ span{
+    color: black;
+    font-size: 12px;
+    transform: translateY(-20px);
+  }
+  
+  .contactForm .inputBox input[type="submit"]{
+    width: 100%;
+    background: #000000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+  }
+  .title-product{
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -80px;
+    margin-bottom: -80px;
+  }
+  
+  .gallery{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+  }
+  
+  .product-card{
+    width: 20%;
+    background-color: #FDFF9A;
+    padding: 16px;
+    box-shadow: 0 5px 5px #e1e1e1;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    margin-left: 80px;
+    margin-right:80px;
+  }
+  
+  .product-card img{
+    width: 100%;
+    border-radius: 20px;
+  }
+  
+  .product-card p{
+    display: flex;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .product-card span{
+    font-size: 14px;
+    display: flex;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  .button button{
+    background-color: #FDFF9A;
+    border: none;
+  }
+
+  .button button:hover{
+    background-color: #000000;
+    color: white;
+  }
+  
+  .we-customize p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+    font-size: 30px;
+    margin-top: -50px;
+    margin-bottom: 40px;
+  }
+
+  .we-customize p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+    font-size: 30px;
+    margin-top: -50px;
+    margin-bottom: 40px;
+  }
+  
+  .footer-box{
+    max-width: 1170px;
+    margin:auto;
+  }
+  .row{
+    display: flex;
+    flex-wrap: wrap;
+  }
+  ul{
+    list-style: none;
+  }
+  .footer{
+    background-color:#FDFF9A;
+      padding: 70px 0;
+  }
+  .footer-col{
+     width: 25%;
+     padding: 0 15px;
+  }
+
+  .footer-col a{
+    text-decoration: none;
+  }
+  
+
+  .footer-col h4{
+    font-size: 18px;
+    color: black;
+    text-transform: capitalize;
+    margin-bottom: 35px;
+    font-weight: 500;
+    position: relative;
+    margin-left: -35p;
+  }
+  .footer-col h4::before{
+    content: '';
+    position: absolute;
+    left:0;
+    bottom: -10px;
+    background-color: black;
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+  }
+  .footer-col ul li:not(:last-child){
+    margin-bottom: 10px;
+  }
+  .footer-col ul li a{
+    font-size: 16px;
+    text-transform: capitalize;
+    color: black;
+    text-decoration: none;
+    font-weight: 300;
+    color: black;
+    display: block;
+    transition: all 0.3s ease;
+  }
+
+  .footer-col ul li{
+    font-size: 16px;
+    text-transform: capitalize;
+    color: black;
+    text-decoration: none;
+    font-weight: 300;
+    color: black;
+    display: block;
+    transition: all 0.3s ease;
+    margin-left: -35px;
+  }
+  .footer-col ul li a:hover{
+    color: black;
+    padding-left: 8px;
+  }
+  .footer-col .social-links a{
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    margin:0 10px 10px 0;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: black;
+    transition: all 0.5s ease;
+  }
